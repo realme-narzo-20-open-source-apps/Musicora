@@ -1,0 +1,6 @@
+<resources>
+    <!-- Launch window and icon colors; match CharcoalBg, CharcoalSurface and CrimsonRed in Theme.kt. -->
+    <color name="harmonia_bg">#0E1014</color>
+    <color name="harmonia_surface">#161920</color>
+    <color name="harmonia_accent">#FF3B4E</color>
+</resources>

@@ -1,0 +1,29 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific
+local.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+google-services.json
+.env
+
+# Build artifacts
+*.apk
+*.aab
+
+# OS
+.DS_Store

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Musicora</string>
+    <string name="playback_channel_name">Music Playback</string>
+    <string name="playback_channel_desc">Media controls for active playback</string>
+    <string name="download_channel_name">Downloads</string>
+    <string name="download_channel_desc">Progress notifications for song downloads</string>
+</resources>

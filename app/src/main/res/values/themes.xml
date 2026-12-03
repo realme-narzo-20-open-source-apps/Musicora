@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Harmonia" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/harmonia_bg</item>
+        <item name="android:statusBarColor">@color/harmonia_bg</item>
+        <item name="android:navigationBarColor">@color/harmonia_surface</item>
+        <item name="android:colorBackground">@color/harmonia_bg</item>
+    </style>
+</resources>
